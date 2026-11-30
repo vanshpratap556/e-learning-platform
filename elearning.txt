@@ -1,1 +1,4 @@
-#course management
+Course Name: Artificial Intelligence
+Instructor Name: Dr Sakshi
+Course Duration: 2 Months
+Course Fees: 50000
